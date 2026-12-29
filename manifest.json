@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T20:24:10Z",
+  "updatedAt": "2026-12-29T21:54:14Z",
   "packs": [
     {
       "code": "ar",
@@ -200,6 +200,40 @@
         "path": "write_helper/fr.json",
         "sizeBytes": 322886,
         "sha256": "240819565d46b467d13040b80845433d7a61185769333665b7dd2d5b340eb556"
+      }
+    },
+    {
+      "code": "ko",
+      "label": "한국어",
+      "flag": "🇰🇷",
+      "isRtl": false,
+      "ttsLocale": "ko-KR",
+      "mlKitTag": "ko",
+      "voskModelDirName": null,
+      "normalizationMode": "cjk",
+      "letterRegexPattern": "[\\uAC00-\\uD7AF\\u3131-\\u318E]",
+      "gridAlphabet": "ㄱㄴㄷㄹㅁㅂㅅㅇㅈㅊㅋㅌㅍㅎㅏㅑㅓㅕㅗㅛㅜㅠㅡㅣ",
+      "fillerTokens": [],
+      "voiceSampleRh": "후삼과 함께 읽기에 오신 것을 환영합니다",
+      "voiceSampleWh": "후삼과 함께 쓰기에 오신 것을 환영합니다",
+      "digitStyle": "western",
+      "supportTier": "beta",
+      "supportsLetterForms": false,
+      "supportsHarakaat": false,
+      "supportsWordSearch": false,
+      "supportsSyllables": false,
+      "isBundled": false,
+      "requiredEngineVersion": 1,
+      "version": 1,
+      "rh": {
+        "path": "read_helper/ko.json",
+        "sizeBytes": 342101,
+        "sha256": "b3b4209179c87c15cb69ade37838beb9b40359f5907d3b3e412239c842dbc165"
+      },
+      "wh": {
+        "path": "write_helper/ko.json",
+        "sizeBytes": 326541,
+        "sha256": "918cab498aeb80ae1d3cbe8dfedc0531d3c89d31a7a445ce7cc9f2b22bd07f31"
       }
     },
     {
