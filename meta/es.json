@@ -1,0 +1,31 @@
+{
+  "code": "es",
+  "label": "Español",
+  "flag": "🇪🇸",
+  "isRtl": false,
+  "ttsLocale": "es-ES",
+  "mlKitTag": "es",
+  "voskModelDirName": "vosk_es",
+  "normalizationMode": "latin",
+  "letterRegexPattern": "[a-zñáéíóúü]",
+  "gridAlphabet": "ABCDEFGHIJKLMNÑOPQRSTUVWXYZ",
+  "fillerTokens": [
+    "el",
+    "la",
+    "los",
+    "las",
+    "un",
+    "una"
+  ],
+  "voiceSampleRh": "Bienvenido a Lee con Hussam",
+  "voiceSampleWh": "Bienvenido a Escribe con Hussam",
+  "digitStyle": "western",
+  "supportTier": "full",
+  "supportsLetterForms": false,
+  "supportsHarakaat": false,
+  "supportsWordSearch": true,
+  "supportsSyllables": true,
+  "isBundled": true,
+  "requiredEngineVersion": 1,
+  "version": 1
+}

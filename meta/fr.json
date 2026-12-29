@@ -1,0 +1,32 @@
+{
+  "code": "fr",
+  "label": "Français",
+  "flag": "🇫🇷",
+  "isRtl": false,
+  "ttsLocale": "fr-FR",
+  "mlKitTag": "fr",
+  "voskModelDirName": null,
+  "normalizationMode": "latin",
+  "letterRegexPattern": "[a-zàâäæçéèêëîïôœùûüÿ]",
+  "gridAlphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+  "fillerTokens": [
+    "le",
+    "la",
+    "les",
+    "un",
+    "une",
+    "des",
+    "du"
+  ],
+  "voiceSampleRh": "Bienvenue dans Lis avec Hussam",
+  "voiceSampleWh": "Bienvenue dans Écris avec Hussam",
+  "digitStyle": "western",
+  "supportTier": "full",
+  "supportsLetterForms": false,
+  "supportsHarakaat": false,
+  "supportsWordSearch": true,
+  "supportsSyllables": true,
+  "isBundled": true,
+  "requiredEngineVersion": 1,
+  "version": 1
+}

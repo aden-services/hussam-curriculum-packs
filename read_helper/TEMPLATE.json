@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "languageCode": "xx",
+  "letters": [
+    {
+      "char": "A",
+      "spoken": "A"
+    }
+  ],
+  "fallbackWords": [
+    {
+      "id": "fb_xx_1",
+      "cleanWord": "EXAMPLE",
+      "spokenWord": "example",
+      "emoji": "📝"
+    }
+  ],
+  "words": [
+    {
+      "id": "xx_a01",
+      "word": "example",
+      "categoryId": "animals",
+      "emoji": "🦁",
+      "languageCode": "xx"
+    }
+  ],
+  "stories": [],
+  "speechRules": {
+    "letterAliases": {},
+    "numberWords": {}
+  }
+}

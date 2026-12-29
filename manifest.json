@@ -1,5 +1,195 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T23:55:00Z",
-  "packs": []
+  "updatedAt": "2026-12-29T19:58:01Z",
+  "packs": [
+    {
+      "code": "ar",
+      "label": "العربية",
+      "flag": "🇸🇦",
+      "isRtl": true,
+      "ttsLocale": "ar-SA",
+      "mlKitTag": "ar",
+      "voskModelDirName": "vosk_ar",
+      "normalizationMode": "arabic",
+      "letterRegexPattern": "[\\u0621-\\u064A]",
+      "gridAlphabet": "ابتثجحخدذرزسشصضطظعغفقكلمنهوي",
+      "fillerTokens": [],
+      "voiceSampleRh": "أهلاً بك في اقرأ مع حسام",
+      "voiceSampleWh": "أهلاً بك في أكتب مع حسام",
+      "digitStyle": "arabicIndic",
+      "supportTier": "full",
+      "supportsLetterForms": true,
+      "supportsHarakaat": true,
+      "supportsWordSearch": true,
+      "supportsSyllables": true,
+      "isBundled": true,
+      "requiredEngineVersion": 1,
+      "version": 1,
+      "rh": {
+        "path": "read_helper/ar.json",
+        "sizeBytes": 423509,
+        "sha256": "b14774c5541e277a4eef96579f4deab5077cd753a6a95dba899e57dbccb77bc8"
+      },
+      "wh": {
+        "path": "write_helper/ar.json",
+        "sizeBytes": 409306,
+        "sha256": "a1413eaf339470fe9c9218e574a28b31b32d40e4962137546f414204c07e0d70"
+      }
+    },
+    {
+      "code": "en",
+      "label": "English",
+      "flag": "🇬🇧",
+      "isRtl": false,
+      "ttsLocale": "en-US",
+      "mlKitTag": "en",
+      "voskModelDirName": "vosk_en",
+      "normalizationMode": "latin",
+      "letterRegexPattern": "[a-z]",
+      "gridAlphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "fillerTokens": [
+        "a",
+        "an",
+        "the"
+      ],
+      "voiceSampleRh": "Welcome to Read with Hussam",
+      "voiceSampleWh": "Welcome to Write with Hussam",
+      "digitStyle": "western",
+      "supportTier": "full",
+      "supportsLetterForms": false,
+      "supportsHarakaat": false,
+      "supportsWordSearch": true,
+      "supportsSyllables": true,
+      "isBundled": true,
+      "requiredEngineVersion": 1,
+      "version": 1,
+      "rh": {
+        "path": "read_helper/en.json",
+        "sizeBytes": 324050,
+        "sha256": "2db1d10e3d00861aa68f1911ff00955f7d714c24b630a070f75322cccc81d82d"
+      },
+      "wh": {
+        "path": "write_helper/en.json",
+        "sizeBytes": 320775,
+        "sha256": "a4e61022f73e6297ba5a44a47b1a7ff043b5a14025d8017b2be6bf067c5314bc"
+      }
+    },
+    {
+      "code": "es",
+      "label": "Español",
+      "flag": "🇪🇸",
+      "isRtl": false,
+      "ttsLocale": "es-ES",
+      "mlKitTag": "es",
+      "voskModelDirName": "vosk_es",
+      "normalizationMode": "latin",
+      "letterRegexPattern": "[a-zñáéíóúü]",
+      "gridAlphabet": "ABCDEFGHIJKLMNÑOPQRSTUVWXYZ",
+      "fillerTokens": [
+        "el",
+        "la",
+        "los",
+        "las",
+        "un",
+        "una"
+      ],
+      "voiceSampleRh": "Bienvenido a Lee con Hussam",
+      "voiceSampleWh": "Bienvenido a Escribe con Hussam",
+      "digitStyle": "western",
+      "supportTier": "full",
+      "supportsLetterForms": false,
+      "supportsHarakaat": false,
+      "supportsWordSearch": true,
+      "supportsSyllables": true,
+      "isBundled": true,
+      "requiredEngineVersion": 1,
+      "version": 1,
+      "rh": {
+        "path": "read_helper/es.json",
+        "sizeBytes": 326243,
+        "sha256": "7d2b7816d1a81a059484d2962d005667b9b3a8006dce9ff69d0a5684ba824b44"
+      },
+      "wh": {
+        "path": "write_helper/es.json",
+        "sizeBytes": 322155,
+        "sha256": "e1b2f4935f4a6ef7cb4784411d09d5388d050bd5f4e3fede880891473c48b547"
+      }
+    },
+    {
+      "code": "fr",
+      "label": "Français",
+      "flag": "🇫🇷",
+      "isRtl": false,
+      "ttsLocale": "fr-FR",
+      "mlKitTag": "fr",
+      "voskModelDirName": null,
+      "normalizationMode": "latin",
+      "letterRegexPattern": "[a-zàâäæçéèêëîïôœùûüÿ]",
+      "gridAlphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "fillerTokens": [
+        "le",
+        "la",
+        "les",
+        "un",
+        "une",
+        "des",
+        "du"
+      ],
+      "voiceSampleRh": "Bienvenue dans Lis avec Hussam",
+      "voiceSampleWh": "Bienvenue dans Écris avec Hussam",
+      "digitStyle": "western",
+      "supportTier": "full",
+      "supportsLetterForms": false,
+      "supportsHarakaat": false,
+      "supportsWordSearch": true,
+      "supportsSyllables": true,
+      "isBundled": true,
+      "requiredEngineVersion": 1,
+      "version": 1,
+      "rh": {
+        "path": "read_helper/fr.json",
+        "sizeBytes": 324425,
+        "sha256": "ef7e818072006bfa24b963de1c432aa210357f752946c820f4209759d4b373ab"
+      },
+      "wh": {
+        "path": "write_helper/fr.json",
+        "sizeBytes": 322886,
+        "sha256": "240819565d46b467d13040b80845433d7a61185769333665b7dd2d5b340eb556"
+      }
+    },
+    {
+      "code": "tr",
+      "label": "Türkçe",
+      "flag": "🇹🇷",
+      "isRtl": false,
+      "ttsLocale": "tr-TR",
+      "mlKitTag": "tr",
+      "voskModelDirName": null,
+      "normalizationMode": "turkish",
+      "letterRegexPattern": "[abcçdefgğhıijklmnoöprsştuüvyz]",
+      "gridAlphabet": "ABCÇDEFGĞHIİJKLMNOÖPRSŞTUÜVYZ",
+      "fillerTokens": [],
+      "voiceSampleRh": "Hussam ile Okumaya Hoş Geldin",
+      "voiceSampleWh": "Hussam ile Yazmaya Hoş Geldin",
+      "digitStyle": "western",
+      "supportTier": "full",
+      "supportsLetterForms": false,
+      "supportsHarakaat": false,
+      "supportsWordSearch": true,
+      "supportsSyllables": true,
+      "isBundled": true,
+      "requiredEngineVersion": 1,
+      "version": 1,
+      "rh": {
+        "path": "read_helper/tr.json",
+        "sizeBytes": 335030,
+        "sha256": "0214b89b06fa1343898a19d2980537817c504448073ff1f84bb758f73fa701e4"
+      },
+      "wh": {
+        "path": "write_helper/tr.json",
+        "sizeBytes": 326397,
+        "sha256": "101c1094f4af6a2a533ff80841eee2a354c01b90ac6c1cd782808d3a74bac451"
+      }
+    }
+  ]
 }

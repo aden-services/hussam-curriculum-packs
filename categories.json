@@ -1,0 +1,482 @@
+[
+  {
+    "id": "animals",
+    "emoji": "🦁",
+    "colorValue": 4278239395,
+    "titles": {
+      "ar": "الحيوانات",
+      "en": "Animals",
+      "es": "Animales",
+      "fr": "Animaux",
+      "tr": "Hayvanlar"
+    }
+  },
+  {
+    "id": "fruits",
+    "emoji": "🍎",
+    "colorValue": 4294948611,
+    "titles": {
+      "ar": "الفواكه",
+      "en": "Fruits",
+      "es": "Frutas",
+      "fr": "Fruits",
+      "tr": "Meyveler"
+    }
+  },
+  {
+    "id": "nature",
+    "emoji": "☀️",
+    "colorValue": 4281908728,
+    "titles": {
+      "ar": "الطبيعة",
+      "en": "Nature",
+      "es": "Naturaleza",
+      "fr": "Nature",
+      "tr": "Doğa"
+    }
+  },
+  {
+    "id": "home",
+    "emoji": "🏠",
+    "colorValue": 4294668677,
+    "titles": {
+      "ar": "البيت",
+      "en": "Home",
+      "es": "Casa",
+      "fr": "Maison",
+      "tr": "Ev"
+    }
+  },
+  {
+    "id": "birds",
+    "emoji": "🦅",
+    "colorValue": 4278239395,
+    "titles": {
+      "ar": "الطيور",
+      "en": "Birds",
+      "es": "Aves",
+      "fr": "Oiseaux",
+      "tr": "Kuşlar"
+    }
+  },
+  {
+    "id": "sea",
+    "emoji": "🐋",
+    "colorValue": 4278355143,
+    "titles": {
+      "ar": "عالم البحار",
+      "en": "Sea World",
+      "es": "Mundo Marino",
+      "fr": "Monde marin",
+      "tr": "Deniz Dünyası"
+    }
+  },
+  {
+    "id": "insects",
+    "emoji": "🦋",
+    "colorValue": 4280468830,
+    "titles": {
+      "ar": "الحشرات",
+      "en": "Insects",
+      "es": "Insectos",
+      "fr": "Insectes",
+      "tr": "Böcekler"
+    }
+  },
+  {
+    "id": "vegetables",
+    "emoji": "🥕",
+    "colorValue": 4294538006,
+    "titles": {
+      "ar": "الخضروات",
+      "en": "Vegetables",
+      "es": "Verduras",
+      "fr": "Légumes",
+      "tr": "Sebzeler"
+    }
+  },
+  {
+    "id": "food",
+    "emoji": "🍞",
+    "colorValue": 4293571336,
+    "titles": {
+      "ar": "الأطعمة",
+      "en": "Food & Drinks",
+      "es": "Comida",
+      "fr": "Aliments",
+      "tr": "Yiyecek ve İçecekler"
+    }
+  },
+  {
+    "id": "body",
+    "emoji": "👁️",
+    "colorValue": 4293675161,
+    "titles": {
+      "ar": "أعضاء الجسم",
+      "en": "Body Parts",
+      "es": "Cuerpo",
+      "fr": "Corps",
+      "tr": "Vücut Bölümleri"
+    }
+  },
+  {
+    "id": "clothes",
+    "emoji": "👕",
+    "colorValue": 4287323382,
+    "titles": {
+      "ar": "الملابس",
+      "en": "Clothes",
+      "es": "Ropa",
+      "fr": "Vêtements",
+      "tr": "Kıyafetler"
+    }
+  },
+  {
+    "id": "colors",
+    "emoji": "🎨",
+    "colorValue": 4294197086,
+    "titles": {
+      "ar": "الألوان",
+      "en": "Colors",
+      "es": "Colores",
+      "fr": "Couleurs",
+      "tr": "Renkler"
+    }
+  },
+  {
+    "id": "transport",
+    "emoji": "🚗",
+    "colorValue": 4278630100,
+    "titles": {
+      "ar": "المواصلات",
+      "en": "Transport",
+      "es": "Transporte",
+      "fr": "Transports",
+      "tr": "Ulaşım"
+    }
+  },
+  {
+    "id": "jobs",
+    "emoji": "👨‍⚕️",
+    "colorValue": 4279548070,
+    "titles": {
+      "ar": "المهن",
+      "en": "Jobs",
+      "es": "Profesiones",
+      "fr": "Métiers",
+      "tr": "Meslekler"
+    }
+  },
+  {
+    "id": "school",
+    "emoji": "🎒",
+    "colorValue": 4282090230,
+    "titles": {
+      "ar": "المدرسة",
+      "en": "School",
+      "es": "Escuela",
+      "fr": "École",
+      "tr": "Okul"
+    }
+  },
+  {
+    "id": "shapes",
+    "emoji": "🔺",
+    "colorValue": 4289222135,
+    "titles": {
+      "ar": "الأشكال والأرقام",
+      "en": "Shapes & Numbers",
+      "es": "Formas y Números",
+      "fr": "Formes et nombres",
+      "tr": "Şekiller ve Sayılar"
+    }
+  },
+  {
+    "id": "weather",
+    "emoji": "🌦️",
+    "colorValue": 4279150057,
+    "titles": {
+      "ar": "الطقس والفصول",
+      "en": "Weather",
+      "es": "Clima",
+      "fr": "Météo et saisons",
+      "tr": "Hava ve Mevsimler"
+    }
+  },
+  {
+    "id": "space",
+    "emoji": "🚀",
+    "colorValue": 4284704497,
+    "titles": {
+      "ar": "الفضاء",
+      "en": "Space",
+      "es": "Espacio",
+      "fr": "Espace",
+      "tr": "Uzay"
+    }
+  },
+  {
+    "id": "sports",
+    "emoji": "⚽",
+    "colorValue": 4279286145,
+    "titles": {
+      "ar": "الرياضة",
+      "en": "Sports",
+      "es": "Deportes",
+      "fr": "Sports",
+      "tr": "Spor"
+    }
+  },
+  {
+    "id": "music",
+    "emoji": "🥁",
+    "colorValue": 4294286859,
+    "titles": {
+      "ar": "الأدوات والموسيقى",
+      "en": "Tools & Music",
+      "es": "Música y Herramientas",
+      "fr": "Outils et musique",
+      "tr": "Aletler ve Müzik"
+    }
+  },
+  {
+    "id": "family",
+    "emoji": "👪",
+    "colorValue": 4294668677,
+    "titles": {
+      "ar": "العائلة",
+      "en": "Family",
+      "es": "Familia",
+      "fr": "Famille",
+      "tr": "Aile"
+    }
+  },
+  {
+    "id": "places",
+    "emoji": "🕌",
+    "colorValue": 4278239395,
+    "titles": {
+      "ar": "الأماكن",
+      "en": "Places",
+      "es": "Lugares",
+      "fr": "Lieux",
+      "tr": "Yerler"
+    }
+  },
+  {
+    "id": "verbs",
+    "emoji": "🏃",
+    "colorValue": 4279548070,
+    "titles": {
+      "ar": "الأفعال اليومية",
+      "en": "Daily Verbs",
+      "es": "Verbos",
+      "fr": "Verbes du jour",
+      "tr": "Günlük Fiiller"
+    }
+  },
+  {
+    "id": "adjectives",
+    "emoji": "😊",
+    "colorValue": 4287323382,
+    "titles": {
+      "ar": "الصفات",
+      "en": "Adjectives",
+      "es": "Adjetivos",
+      "fr": "Adjectifs",
+      "tr": "Sıfatlar"
+    }
+  },
+  {
+    "id": "feelings",
+    "emoji": "😊",
+    "colorValue": 4294197086,
+    "titles": {
+      "ar": "المشاعر",
+      "en": "Feelings",
+      "es": "Emociones",
+      "fr": "Émotions",
+      "tr": "Duygular"
+    }
+  },
+  {
+    "id": "kitchen",
+    "emoji": "🍳",
+    "colorValue": 4294538006,
+    "titles": {
+      "ar": "المطبخ",
+      "en": "Kitchen",
+      "es": "Cocina",
+      "fr": "Cuisine",
+      "tr": "Mutfak"
+    }
+  },
+  {
+    "id": "tech",
+    "emoji": "💻",
+    "colorValue": 4282090230,
+    "titles": {
+      "ar": "التقنية",
+      "en": "Technology",
+      "es": "Tecnología",
+      "fr": "Technologie",
+      "tr": "Teknoloji"
+    }
+  },
+  {
+    "id": "time",
+    "emoji": "⏰",
+    "colorValue": 4279150057,
+    "titles": {
+      "ar": "الوقت والأيام",
+      "en": "Time & Days",
+      "es": "Tiempo y Días",
+      "fr": "Temps et jours",
+      "tr": "Zaman ve Günler"
+    }
+  },
+  {
+    "id": "farm",
+    "emoji": "🚜",
+    "colorValue": 4284850957,
+    "titles": {
+      "ar": "المزرعة",
+      "en": "Farm",
+      "es": "Granja",
+      "fr": "Ferme",
+      "tr": "Çiftlik"
+    }
+  },
+  {
+    "id": "toys",
+    "emoji": "🧸",
+    "colorValue": 4293675161,
+    "titles": {
+      "ar": "الألعاب",
+      "en": "Toys",
+      "es": "Juguetes",
+      "fr": "Jouets",
+      "tr": "Oyuncaklar"
+    }
+  },
+  {
+    "id": "health",
+    "emoji": "🧼",
+    "colorValue": 4279286145,
+    "titles": {
+      "ar": "الصحة والنظافة",
+      "en": "Health & Hygiene",
+      "es": "Salud e Higiene",
+      "fr": "Santé et hygiène",
+      "tr": "Sağlık ve Hijyen"
+    }
+  },
+  {
+    "id": "manners",
+    "emoji": "🤝",
+    "colorValue": 4279548070,
+    "titles": {
+      "ar": "الآداب والقيم",
+      "en": "Manners & Values",
+      "es": "Modales y Valores",
+      "fr": "Politesse et valeurs",
+      "tr": "Nezaket ve Değerler"
+    }
+  },
+  {
+    "id": "celebrations",
+    "emoji": "🎉",
+    "colorValue": 4289222135,
+    "titles": {
+      "ar": "الأعياد والمناسبات",
+      "en": "Celebrations",
+      "es": "Celebraciones",
+      "fr": "Fêtes",
+      "tr": "Bayramlar ve Kutlamalar"
+    }
+  },
+  {
+    "id": "desert",
+    "emoji": "🏜️",
+    "colorValue": 4292441862,
+    "titles": {
+      "ar": "الصحراء والغابة",
+      "en": "Desert & Forest",
+      "es": "Desierto y Bosque",
+      "fr": "Désert et forêt",
+      "tr": "Çöl ve Orman"
+    }
+  },
+  {
+    "id": "drinks",
+    "emoji": "🧃",
+    "colorValue": 4293571336,
+    "titles": {
+      "ar": "المشروبات والحلويات",
+      "en": "Drinks & Treats",
+      "es": "Bebidas y Postres",
+      "fr": "Boissons et douceurs",
+      "tr": "İçecekler ve Tatlılar"
+    }
+  },
+  {
+    "id": "furniture",
+    "emoji": "🛋️",
+    "colorValue": 4287323382,
+    "titles": {
+      "ar": "الأثاث والغرف",
+      "en": "Furniture & Rooms",
+      "es": "Muebles y Cuartos",
+      "fr": "Meubles et pièces",
+      "tr": "Mobilya ve Odalar"
+    }
+  },
+  {
+    "id": "garden",
+    "emoji": "🌻",
+    "colorValue": 4280468830,
+    "titles": {
+      "ar": "الحديقة والزهور",
+      "en": "Garden & Flowers",
+      "es": "Jardín y Flores",
+      "fr": "Jardin et fleurs",
+      "tr": "Bahçe ve Çiçekler"
+    }
+  },
+  {
+    "id": "beach",
+    "emoji": "🏖️",
+    "colorValue": 4278630100,
+    "titles": {
+      "ar": "الشاطئ والرحلات",
+      "en": "Beach & Camping",
+      "es": "Playa y Campamento",
+      "fr": "Plage et camping",
+      "tr": "Plaj ve Kamp"
+    }
+  },
+  {
+    "id": "safety",
+    "emoji": "🚦",
+    "colorValue": 4293870660,
+    "titles": {
+      "ar": "السلامة والمرور",
+      "en": "Safety & Traffic",
+      "es": "Seguridad y Tráfico",
+      "fr": "Sécurité routière",
+      "tr": "Güvenlik ve Trafik"
+    }
+  },
+  {
+    "id": "countries",
+    "emoji": "🌍",
+    "colorValue": 4278355143,
+    "titles": {
+      "ar": "الجغرافيا والعالم",
+      "en": "World & Geography",
+      "es": "Mundo y Geografía",
+      "fr": "Monde et géographie",
+      "tr": "Dünya ve Coğrafya"
+    }
+  }
+]
