@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T21:54:14Z",
+  "updatedAt": "2026-12-30T12:05:15Z",
   "packs": [
     {
       "code": "ar",
@@ -234,6 +234,49 @@
         "path": "write_helper/ko.json",
         "sizeBytes": 326541,
         "sha256": "918cab498aeb80ae1d3cbe8dfedc0531d3c89d31a7a445ce7cc9f2b22bd07f31"
+      }
+    },
+    {
+      "code": "pt",
+      "label": "Português",
+      "flag": "🇧🇷",
+      "isRtl": false,
+      "ttsLocale": "pt-BR",
+      "mlKitTag": "pt-BR",
+      "voskModelDirName": null,
+      "normalizationMode": "latin",
+      "letterRegexPattern": "[a-záàâãçéêíóôõú]",
+      "gridAlphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "fillerTokens": [
+        "o",
+        "a",
+        "os",
+        "as",
+        "um",
+        "uma",
+        "uns",
+        "umas"
+      ],
+      "voiceSampleRh": "Bem-vindo ao Leia com Hussam",
+      "voiceSampleWh": "Bem-vindo ao Escreva com Hussam",
+      "digitStyle": "western",
+      "supportTier": "full",
+      "supportsLetterForms": false,
+      "supportsHarakaat": false,
+      "supportsWordSearch": true,
+      "supportsSyllables": true,
+      "isBundled": false,
+      "requiredEngineVersion": 1,
+      "version": 1,
+      "rh": {
+        "path": "read_helper/pt.json",
+        "sizeBytes": 335547,
+        "sha256": "8179df84bed9cd5ed0b063e01dcc237d419899c1d8a873aec75b59483a6ad603"
+      },
+      "wh": {
+        "path": "write_helper/pt.json",
+        "sizeBytes": 325865,
+        "sha256": "42d45e91dbe53dbc91feedd499f31746871fba2a8e000642811048485a205489"
       }
     },
     {
